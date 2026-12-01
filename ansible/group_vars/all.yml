@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/xoston/devops-ci-app"
+app_tag: "f61ee3cdfc28c3d62531939e7841086ac954c8b5"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
